@@ -1,0 +1,4 @@
+Ejecutar en windows powershell
+
+python --version
+pip install tkcalendar
